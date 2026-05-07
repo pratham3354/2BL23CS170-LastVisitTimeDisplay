@@ -1,0 +1,13 @@
+<web-app>
+
+    <servlet>
+        <servlet-name>LastVisitServlet</servlet-name>
+        <servlet-class>LastVisitServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LastVisitServlet</servlet-name>
+        <url-pattern>/visit</url-pattern>
+    </servlet-mapping>
+
+</web-app>
